@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bonsa Tamasgen | UI/UX & Front-End Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <h2 class="logo">Bonsa T.</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<!-- HOME SECTION - Improved -->
+<section id="home" class="section home">
+  <h1>Hi, I'm <span class="highlight">Bonsa Tamasgen</span></h1>
+  <h2 class="subtitle">UI/UX Designer & Front-End Developer</h2>
+  
+  <p class="hero-description">
+    I craft beautiful, responsive, and user-centered digital experiences.<br>
+    Turning ideas into clean, modern interfaces with passion for design and code.
+  </p>
+
+  <div class="hero-buttons">
+    <button onclick="scrollToSection('projects')" class="btn-primary">
+      View My Projects
+    </button>
+  </div>
+  <!-- Optional: Social Icons -->
+  <div class="social-icons">
+    <a href="https://github.com/bon-urji" target="_blank">GitHub</a>
+    <a href="https://t.me/boni3tko" target="_blank">telegram</a>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <h2>My Skills</h2>
+  <div class="skills-container">
+    <div class="skill-item">Responsive Web Design</div>
+    <div class="skill-item">HTML5, CSS3, JavaScript</div>
+    <div class="skill-item">User-Centered Design</div>
+    <div class="skill-item">Creativity & Attention to Detail</div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <h2>About Me</h2>
+  <div class="about-container">
+    <div class="about-image">
+      <img src="photo_2025-06-24_16-28-08.jpg" alt="Bonsa Tamasgen">
+    </div>
+    <div class="about-text">
+      <p>
+        Passionate UI/UX & Front-End Developer with a background in Electrical and Computer Engineering. 
+        I specialize in designing and building modern, responsive interfaces that deliver exceptional user experiences.
+      </p>
+      <p>
+        I combine creative visual design with clean, efficient code. Through self-learning and hands-on projects, 
+        I have developed strong skills in wireframing, UI aesthetics, and front-end technologies to create intuitive digital products.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section">
+  <h2>Education</h2>
+  <div class="edu-card">
+    <h3>Wollega University</h3>
+    <p><strong>Bachelor's Degree:</strong> Electrical and Computer Engineering</p>
+    <p>
+      Built a solid foundation in programming, systems thinking, and problem-solving. 
+      Combined academic knowledge with intensive self-study in UI/UX principles and modern front-end development.
+    </p>
+  </div>
+</section>
+
+<!-- CERTIFICATES - Now Horizontal like Projects -->
+<section id="certificates" class="section">
+  <h2>Certificates</h2>
+  <div class="projects-container">   <!-- Reusing the same container class for horizontal layout -->
+
+    <div class="card cert-card">
+      <img src="photo_2025-07-20_23-10-41.jpg" alt="Frontend Libraries Certificate">
+      <h3>Frontend Libraries</h3>
+      <p>Advanced front-end development concepts</p>
+    </div>
+
+    <div class="card cert-card">
+      <img src="photo_2025-07-20_23-12-34.jpg" alt="Responsive Web Design Certificate">
+      <h3>Responsive Web Design</h3>
+      <p>Creating mobile-first, adaptive interfaces</p>
+    </div>
+
+    <div class="card cert-card">
+      <img src="photo_2026-03-21_18-01-00.jpg" alt="Fullstack Development Certificate">
+      <h3>Fullstack Development</h3>
+      <p>End-to-end web application development</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <h2>Featured Projects</h2>
+  <p class="section-subtitle">UI/UX focused front-end work showcasing visual design and responsiveness</p>
+
+  <div class="projects-container">
+
+    <div class="card">
+      <img src="to.png" alt="Todo List App">
+      <h3>Todo List Application</h3>
+      <p>Modern, clean UI with smooth interactions, dark mode, and fully responsive design. Focused on intuitive user experience and visual hierarchy.</p>
+      <a href="https://to-do-list-9ul4.vercel.app/" target="_blank">View Live Demo →</a>
+    </div>
+
+    <div class="card">
+      <img src="javascript.PNG" alt="Calculator App">
+      <h3>Interactive Calculator</h3>
+      <p>Visually appealing calculator with animated buttons and responsive layout. Emphasized clean visual design and user-friendly interactions.</p>
+      <a href="https://calculater-hazel.vercel.app/" target="_blank">View Live Demo →</a>
+    </div>
+
+    <!-- Add more project cards here as you build them (highly recommended) -->
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <h2>Let's Connect</h2>
+  <div class="contact-container">
+    
+    <div class="contact-info">
+      <p>📧 Email: bonsatamasgen11@gmail.com</p>
+      <p>📞 Phone: +251 918 357 214</p>
+      <p>📍 Location: Addis Ababa, Ethiopia</p>
+    </div>
+
+    <form onsubmit="submitForm(event)">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Bonsa Tamasgen | UI/UX & Front-End Developer</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
